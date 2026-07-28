@@ -33,9 +33,3 @@ python3 -m http.server 8000
 - Add an image gallery with thumbnails and lightbox
 - Add JavaScript for interactivity (filters, search)
 - Prepare assets and sample artwork content
-
-## License
-This project is provided as-is. Add a specific license file if you want to open-source it.
-
----
-If you want, I can add a `LICENSE` file, example images, or a simple gallery script next.
