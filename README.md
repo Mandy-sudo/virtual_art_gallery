@@ -13,23 +13,10 @@ A minimal static website for a virtual art gallery. This repository contains the
 - [contact.html](contact.html) — contact form / details
 - [styles.css](styles.css) — site styles
 
-## Getting Started
+## Live Demo
+https://mandy-sudo.github.io/virtual_art_gallery/
 
-Prerequisites: any modern web browser. Optionally, a simple static server for local testing.
+## Screenshots
+<img width="1351" height="1755" alt="image" src="https://github.com/user-attachments/assets/91a0cb21-fbdc-4fe5-81ac-0862cbf2fdeb" />
+<img width="1344" height="2280" alt="image" src="https://github.com/user-attachments/assets/0a32cc87-d228-45fd-a5fb-2af19bc8856f" />
 
-To view locally, open `index.html` in your browser, or run a local server:
-
-```bash
-# from the project root
-python3 -m http.server 8000
-# then open http://localhost:8000
-```
-
-## Development
-- Edit the HTML files to change content.
-- Update `styles.css` to change appearance.
-
-## Next Steps / Ideas
-- Add an image gallery with thumbnails and lightbox
-- Add JavaScript for interactivity (filters, search)
-- Prepare assets and sample artwork content
